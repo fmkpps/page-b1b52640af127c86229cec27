@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "95aba325c05e1fbdf241d8fd",
+  "owner": "fmkpps",
+  "repo": "page-b1b52640af127c86229cec27",
+  "title": "无忧",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "b1b52640af127c86229cec27",
+      "a": "无忧",
+      "b": "机场官网线路发布页",
+      "entity": "无忧",
+      "brand": "无忧",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a954ea2676606db19a61815dd833bc4bf0a2ad03ae8f0372acd90db19e88d2b6",
+      "content": {
+        "primary_entity": "无忧",
+        "keyword1": "无忧",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按系统挑选客户端并导入订阅地址。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "按设备与预算挑选合适的套餐，完成订阅配置。",
+          "AI_CLOSING_TITLE": "为你的设备选好方案",
+          "AI_DESCRIPTION": "，无忧提供基础版、旗舰版与团队版三档订阅，覆盖每月 100GB 到 1000GB 流量，支持 3 到 20 台设备同时在线。根据手机、电脑或路由器的使用场景选择对应客户端，再用订阅地址完成导入即可开始使用。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备并带 IPLC 专线；团队版每月 1000GB、支持 20 台设备，适合多人使用。",
+          "AI_FAQ_ANSWER_2": "旗舰版和团队版套餐包含流媒体解锁，基础版提供基础流媒体解锁，具体可解锁范围以节点说明为准。",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台、旗舰版支持 5 台、团队版支持 20 台设备同时在线。超出数量时可考虑升级到更高档套餐。",
+          "AI_FAQ_ANSWER_4": "导入订阅时建议先确认客户端为较新版本，再填入订阅地址并选择节点。若连接无响应，可切换节点或检查本地网络。",
+          "AI_FAQ_ANSWER_5": "三档套餐均提供月付和年付两种周期，年付更划算。长期使用的用户可按年支付，短期需求可先按月体验。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版主要区别是什么？",
+          "AI_FAQ_QUESTION_2": "哪些套餐支持流媒体解锁？",
+          "AI_FAQ_QUESTION_3": "同时在线设备数量不够用怎么办？",
+          "AI_FAQ_QUESTION_4": "订阅导入后无法连接应如何处理？",
+          "AI_FAQ_QUESTION_5": "月付和年付该如何选？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "围绕套餐档位、设备数量与订阅周期快速了解无忧。",
+          "AI_FEATURES_TITLE": "特点概览",
+          "AI_FEATURE_TEXT_1": "基础版适合单人使用，旗舰版适合多设备个人用户，团队版面向小团队协作场景。",
+          "AI_FEATURE_TEXT_2": "从 3 台到 20 台同时在线，按实际设备数量选择对应档位，避免超出限制。",
+          "AI_FEATURE_TEXT_3": "月付与年付两种周期，年付价格更低，长期使用可以优先考虑按年支付。",
+          "AI_FEATURE_TITLE_1": "套餐按需选择",
+          "AI_FEATURE_TITLE_2": "设备数量匹配",
+          "AI_FEATURE_TITLE_3": "周期灵活",
+          "AI_GUIDE_INTRO": "从选择套餐到完成订阅配置的三步流程。",
+          "AI_GUIDE_TITLE": "使用指引",
+          "AI_HERO_INTRO": "无忧提供基础版、旗舰版与团队版三档订阅，流量从每月 100GB 到 1000GB，支持多设备同时在线，适合手机、电脑与路由器等常见场景。",
+          "AI_HERO_SUBTITLE": "多档订阅，适配多种设备",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖不同流量需求",
+          "AI_HIGHLIGHT_2": "3 至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "月付年付灵活选择",
+          "AI_PLANS_INTRO": "基础版每月 100GB，旗舰版每月 300GB 并带 IPLC 专线，团队版每月 1000GB。按流量、设备数量与预算对比即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据使用人数、所需流量和同时在线设备数量，从基础版、旗舰版与团队版中挑选合适的一档。",
+          "AI_STEP_TEXT_2": "查看所选客户端对系统版本和历史版本的要求，确认设备可以正常安装使用。",
+          "AI_STEP_TEXT_3": "按对应客户端的导入说明填入订阅地址并选择节点，即可开始使用无忧服务。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "无忧订阅方案"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xingyiai.cn",
+    "host": "xingyiai.cn"
+  },
+  "file_hashes": {
+    "index.html": "67fe9e2145455e6d9ce844d498c1fc64b36a0368d628a55b2bf8aed4485c9813",
+    "sitemap.xml": "6665f5070cec02afcd64a0735b98bca4a9ae2f27018b1c1f382b7ff4950bd2d5",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "362cdf6ced1af68cc0b3314f220888b8cd2f5d5cca21843ef90124a41874e454",
+    "robots.txt": "58a5012d0ebb9af58d06bd7f4e2a1d29b849da81acaaa643944a32e23bfa1537",
+    "acf0bdf027aedc239043305a01404ac9.txt": "1445998f5acc4e0acc609e57dd9cd72c3d64aef9d446ed060c1497217ee863ff"
+  },
+  "revision": "2ff36f25f40b18bdde4f075edeec16b0221307b4bcbde1ff7cc506516b11f565"
+}
